@@ -11,7 +11,7 @@ slt = pytz.timezone('Asia/Colombo')
 # === Load and process data ===
 @st.cache_data
 def load_data():
-    df = pd.read_csv("combined_2024.csv")
+    df = pd.read_csv("combined_DAMR_2024-2025.csv")
     df['Date'] = pd.to_datetime(df['Date'], dayfirst=True, errors='coerce')
 
     def parse_custom_time(row):
